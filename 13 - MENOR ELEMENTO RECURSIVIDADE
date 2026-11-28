@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int menorElemento(int vet[], int tamanho) {
+
+    if(tamanho == 1)
+        return vet[0];
+
+    int menor = menorElemento(vet, tamanho - 1);
+
+    if(vet[tamanho - 1] < menor)
+        return vet[tamanho - 1];
+
+    return menor;
+}
+
+int main() {
+    int tamanho;
+
+    printf("DIGITE O TAMANHO DO VETOR: ");
+    scanf("%d", &tamanho);
+
+    int vet[tamanho];
+
+    for(int i = 0; i < tamanho; i++) {
+        printf("DIGITE O ELEMENTO %d: ", i + 1);
+        scanf("%d", &vet[i]);
+    }
+
+    printf("\nMENOR ELEMENTO: %d", menorElemento(vet, tamanho));
+
+    return 0;
+}
