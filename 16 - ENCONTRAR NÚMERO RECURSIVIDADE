@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int contar(int N, int K) {
+
+    if(N == 0)
+        return 0;
+
+    return (N % 10 == K) + contar(N / 10, K);
+}
+
+int main() {
+    int N, K;
+
+    printf("DIGITE UM NUMERO: ");
+    scanf("%d", &N);
+
+    printf("DIGITE O DIGITO QUE DESEJA PROCURAR: ");
+    scanf("%d", &K);
+
+    printf("O DIGITO %d APARECE %d VEZES.", K, contar(N, K));
+
+    return 0;
+}
