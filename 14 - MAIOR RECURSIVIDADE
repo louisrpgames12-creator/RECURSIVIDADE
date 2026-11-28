@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int maiorElemento(int vet[], int tamanho) {
+
+    if(tamanho == 1)
+        return vet[0];
+
+    int maior = maiorElemento(vet, tamanho - 1);
+
+    if(vet[tamanho - 1] > maior)
+        return vet[tamanho - 1];
+
+    return maior;
+}
+
+int main() {
+    int tamanho;
+
+    printf("DIGITE O TAMANHO DO VETOR: ");
+    scanf("%d", &tamanho);
+
+    int vet[tamanho];
+
+    for(int i = 0; i < tamanho; i++) {
+        printf("DIGITE O ELEMENTO %d: ", i + 1);
+        scanf("%d", &vet[i]);
+    }
+
+    printf("\nMAIOR ELEMENTO: %d", maiorElemento(vet, tamanho));
+
+    return 0;
+}
