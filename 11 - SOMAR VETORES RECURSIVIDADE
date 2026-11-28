@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int somarVetor(int vetor[], int tamanho) {
+    if(tamanho == 0)
+        return 0;
+
+    return vetor[tamanho - 1] + somarVetor(vetor, tamanho - 1);
+}
+
+int main() {
+    int vetor[] = {10, 20, 30, 40, 50};
+    int tamanho = 5;
+
+    printf("Soma dos elementos: %d", somarVetor(vetor, tamanho));
+
+    return 0;
+}
