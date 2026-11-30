@@ -1,0 +1,17 @@
+#include <stdio.h>
+int contador_numero(int numero){
+    if(numero == 0)
+        return 0;
+    return 1 + contador_numero(numero / 10);
+}
+int main() {
+    int numero;
+    
+    printf("ME INFORME UM NUMERO PARA CONTAR A QUANTIDADE: ");
+    scanf("%d", &numero);
+
+    printf("QUANTIDADE DE ALGARISMOS: %d", contador_numero(numero));
+
+    
+    return 0;
+}
