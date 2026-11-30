@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+char palindromo(char *palavra) {
+    if(*palavra == '\0')
+        return '\n';
+    printf("%c", *palavra);
+    palindromo(palavra + 1);
+    printf("%c", *palavra);
+}
+
+int main() {
+    char palavra[10];
+
+    printf("INFORME UMA PALAVRA PARA VERIFICAR SE E UM PALINDROMO: ");
+    scanf("%[^\n]", palavra);
+
+    palindromo(palavra);
+
+    return 0;
+}
