@@ -1,18 +1,17 @@
 #include <stdio.h>
-
-int somatorio(int n) {
-    if (n == 1) {
+int soma(int n){
+    if(n == 1)
         return 1;
-    }
-    return n + somatorio(n - 1);
+    return n + soma(n - 1);
 }
-
 int main() {
-    int n;
+    int numero;
     
-    printf("DIGITE N: ");
-    scanf("%d", &n);
-    printf("%d", somatorio(n));
+    printf("ME INFORME UM NUMERO, QUE VAMOS APLICAR O SOMATORIO: ");
+    scanf("%d", &numero);
+
+    printf("O SOMATORIO: %d",soma(numero));
+
     
     return 0;
 }
