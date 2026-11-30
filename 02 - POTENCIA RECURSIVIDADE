@@ -1,17 +1,16 @@
 #include <stdio.h>
-int potencial(int base, int potencia) {
-    if(potencia == 1) {
+int potencia(int base, int expoente){
+    if(expoente == 1)
         return base;
-    }
-    return base * potencial(base,potencia - 1);
+    return base * potencia(base, expoente - 1);
 }
-
 int main() {
-    int base, potencia;
+    int base, expoente;
     
-    printf("ME INFORME UMA BASE E UMA POTENCIA: ");
-    scanf("%d%d", &base, &potencia);
+    printf("ME INFORME UMA BASE E UM EXPOENTE, RESPECTIVAMENTE: ");
+    scanf("%d%d", &base, &expoente);
 
-    printf("%d", potencial(base, potencia));
+    printf("A POTENCIA: %d",potencia(base, expoente));
+
     return 0;
 }
