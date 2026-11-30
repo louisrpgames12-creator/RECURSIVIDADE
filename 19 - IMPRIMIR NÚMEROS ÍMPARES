@@ -1,0 +1,19 @@
+#include <stdio.h>
+void impar(int n){
+    if(n == 0)
+        return ;
+    impar(n - 1);
+        if(n % 2 == 1)
+            printf("%d ", n);
+}
+
+int main() {
+    int n;
+    
+    printf("ME INFORME UM NUMERO: ");
+    scanf("%d", &n);
+
+    impar(n);
+    
+    return 0;
+}
