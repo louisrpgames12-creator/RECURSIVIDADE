@@ -1,20 +1,18 @@
 #include <stdio.h>
-
-void inverter(int n) {
-    if(n == 0)
+void inversao_numero(int numero){
+    if(numero == 0)
         return;
-
-    printf("%d", n % 10);
-    inverter(n / 10);
+    printf("%d", numero % 10);
+    inversao_numero(numero / 10);
 }
-
 int main() {
     int numero;
-
-    printf("ME INFORME UM NUMERO: ");
+    
+    printf("ME INFORME UM NUMERO PARA MOSTRAR INVERTIDO: ");
     scanf("%d", &numero);
 
-    inverter(numero);
+    inversao_numero(numero);
 
+    
     return 0;
 }
