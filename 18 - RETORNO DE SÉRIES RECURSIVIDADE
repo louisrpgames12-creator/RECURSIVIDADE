@@ -1,0 +1,17 @@
+#include <stdio.h>
+float series(float n){
+    if(n == 1)
+        return (float)1/2;
+    return (n/(n+1)) + series(n-1);
+}
+int main() {
+    float n;
+    
+    printf("ME INFORME UM NUMERO PARA SERIE: ");
+    scanf("%f", &n);
+
+    printf("RETORNO DE SERIES: %.2f", series(n));
+
+    
+    return 0;
+}
